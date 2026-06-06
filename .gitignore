@@ -1,0 +1,13 @@
+# Dependency directories
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Build output
+# index.html
+
+# Local environment files
+.env
+.gemini/
